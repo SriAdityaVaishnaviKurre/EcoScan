@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  
+  --color-eco-green: #15803d;
+  --color-eco-light: #f0fdf4;
+  --color-eco-dark: #14532d;
+  --color-eco-accent: #22c55e;
+  
+  --color-waste-wet: #16a34a;
+  --color-waste-dry: #0284c7;
+  --color-waste-recyclable: #eab308;
+  --color-waste-hazardous: #dc2626;
+  --color-waste-uncertain: #4b5563;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-slate-900 font-sans selection:bg-eco-green selection:text-white;
+  }
+}
+
+@layer components {
+  .eco-card {
+    @apply bg-white border border-slate-200 rounded-2xl shadow-sm transition-all duration-300;
+  }
+  
+  .eco-button {
+    @apply px-6 py-2 bg-eco-green text-white font-semibold rounded-lg transition-all duration-200 hover:bg-eco-dark active:scale-[0.98] shadow-md;
+  }
+
+  .eco-input {
+    @apply w-full bg-slate-50 border border-slate-200 rounded-lg px-4 py-2 focus:ring-2 focus:ring-eco-green focus:border-transparent outline-none transition-all;
+  }
+
+  /* Custom scrollbar for eco theme */
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: #f8fafc;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #15803d;
+  }
+}

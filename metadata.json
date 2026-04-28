@@ -1,0 +1,11 @@
+{
+  "name": "EcoScan: AI Waste Assistant",
+  "description": "An AI-powered smart waste management system using Gemini Vision to promote environmental sustainability and proper disposal protocols.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI Vision Classification",
+    "Real-time Sustainability Assistant"
+  ]
+}
